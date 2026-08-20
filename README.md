@@ -3,6 +3,12 @@
 STM32CubeMX-generated firmware project for the STM32F030x8 (Cortex-M0), built
 with the GNU ARM Embedded toolchain via the provided `Makefile`.
 
+## What it does
+
+On startup, after clock and peripheral init, the firmware writes `hello,
+world!` once over USART2 (PA2 TX / PA3 RX, 38400 8N1) and then sits idle in
+its main loop. See [Core/Src/main.c](Core/Src/main.c).
+
 ## Building with Docker (recommended)
 
 A `Dockerfile` is included with the exact build tools this project needs
