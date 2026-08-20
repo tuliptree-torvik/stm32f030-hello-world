@@ -90,7 +90,8 @@ int main(void)
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
-
+  static const uint8_t hello_msg[] = "hello, world!\r\n";
+  HAL_UART_Transmit(&huart2, hello_msg, sizeof(hello_msg) - 1, HAL_MAX_DELAY);
   /* USER CODE END 2 */
 
   /* Infinite loop */
